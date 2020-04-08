@@ -1,5 +1,4 @@
 ![ERP Software](https://miro.medium.com/max/552/1*SG5vhqtMYwC_73Y7hjjD6Q.png)
-# What to search for in your ERP software vendor for an easy implementation process
 ## Happy clients make me happy.
 > My story of adding sunshine & smiles to my client’s business.
 > Jasmeet
